@@ -107,6 +107,32 @@ Dataset: Olist Brazilian E-Commerce Public Dataset.
 
 The dataset contains information about orders, customers, products, sellers, payments, reviews, and delivery operations.
 
+📥 Download Complete Project Data
+
+The complete cleaned datasets, analytical fact tables, and data quality reports are available on Google Drive.
+
+📂 "Download Complete Project Data" (📥 https://drive.google.com/drive/folders/1aHEx32aU3QiNliFQh74Avi-62IMGPrd8?usp=drive_link)
+
+Formats: Apache Parquet and JSON.
+
+👨‍💻 Author
+
+Ayush Shah
+
+Aspiring Data Analyst | SQL | Power BI | Python
+
+⭐ Thank you for exploring my project!)
+
+Formats: Apache Parquet and JSON.
+
+👨‍💻 Author
+
+Ayush Shah
+
+Aspiring Data Analyst | SQL | Power BI | Python
+
+⭐ Thank you for exploring my project!
+
 🚀 Project Workflow
 
 1. Collected and explored the e-commerce dataset.
